@@ -1,6 +1,0 @@
-local plr = game.Players.LocalPlayer
-local aim = plr:FindFirstChild("Gamepasses") and plr.Gamepasses:FindFirstChild("Aim Assist")
-
-if aim then
-    aim.Value = true
-end
