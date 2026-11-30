@@ -1,0 +1,70 @@
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane2")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane3")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane3")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane4")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane5")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane6")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane7")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane8")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane9")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane10")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane11")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane12")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane13")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane14")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane15")
+-- BONA SSPY
+local remote = game:GetService("ReplicatedStorage").Remote.Event.PlaneShop.ShopAction
+remote:FireServer("Buy", "Plane16")
+--and inf money and more
+-- change to whatever for money val
+game:GetService("ReplicatedStorage"):WaitForChild("Remote"):WaitForChild("Event"):WaitForChild("Eco"):WaitForChild("[C-S]FlightReward"):FireServer(math.huge)
+-- max rebirth
+for i = 1, 1000 do
+game:GetService("ReplicatedStorage"):WaitForChild("Remote"):WaitForChild("Event"):WaitForChild("Rebirth"):WaitForChild("[C-S]RebirthRequest"):FireServer()
+end
+-- annoying trade exploit
+for _,player in pairs(game.Players:GetPlayers()) do
+    if player and player ~= game.Players.LocalPlayer then
+        local args = {"SendRequest",game:GetService("Players"):WaitForChild(player.Name)}
+        game:GetService("ReplicatedStorage"):WaitForChild("Remote"):WaitForChild("Event"):WaitForChild("Trade"):WaitForChild("TradeEvent"):FireServer(unpack(args))
+    end
+end
+-- train anywhere
+local args = {
+	"Start",
+	8,
+	"Treadmill_8"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Remote"):WaitForChild("Event"):WaitForChild("Power"):WaitForChild("[C-S]TreadmillAction"):FireServer(unpack(args))
+-- no need to credit me :D
